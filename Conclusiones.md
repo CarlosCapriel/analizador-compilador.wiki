@@ -1,0 +1,3 @@
+# Conclusiones
+Construir un analizador léxico y sintáctico al principio es retador y al final también(😅), pero conforme fuimos avanzando en clases poco a poco iba siendo más visible, en lo personal creo que es un tema que no se comprende en totalidad pero que las bases si las tenemos para entender mejor como esta construido un compilador y las tareas que realiza este detrás del run file que hacemos nosotros como programadores, tal vez el código no lo comprendo al 100% tan es así que no pude arreglar el error que marco en alguna de las secciones de esta wiki, pero si que me siento con las bases para poder comprender mejor temas que tengan que ver con compiladores.
+De antemano muchas gracias por las clases. 😄 
